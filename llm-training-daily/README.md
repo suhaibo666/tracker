@@ -8,6 +8,7 @@
 
 | 日期 | 日报 | 说明 |
 |---|---|---|
+| 2026-11-29 | [查看日报](llm-training-daily-2026-11-29.md) | MoLT成本边界、医疗与音视频新工件；完整batch后训、容量换吞吐及评估修订 |
 | 2026-11-28 | [查看日报](llm-training-daily-2026-11-28.md) | GigaChat4系统报告；SFT选参、DFly2与分片权重同步、弹性EP及多后端正确性 |
 | 2026-11-27 | [查看日报](llm-training-daily-2026-11-27.md) | 续查26日缺档；循环与MTP证据、模型补录、CPU入站瓶颈和缓存/低精度正确性 |
 | 2026-11-25 | [查看日报](llm-training-daily-2026-11-25.md) | ERNIE/Raon/Bonsai新工件；循环与Muon成本证据、批不变训推、AtomRL和缓存正确性 |
